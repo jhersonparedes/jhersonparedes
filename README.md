@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 ---
 <div align="center">
   
-## 👨‍💻 About Me
+## About Me
 
 I'm an Industrial and Systems Engineering student at **Universidad de Piura (UDEP)** with interests in Business Intelligence, Data Analytics, Operations Research, Process Optimization and Simulation.
 
